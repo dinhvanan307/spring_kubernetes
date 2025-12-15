@@ -1,0 +1,14 @@
+target/
+build/
+.gradle/
+
+*.log
+
+.idea/
+*.iml
+.vscode/
+*.vscode
+.DS_Store
+
+*~
+*.swp
